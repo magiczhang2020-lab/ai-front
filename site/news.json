@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-06T14:58:12.867386+00:00",
+  "updatedAt": "2026-12-06T22:15:47.219524+00:00",
   "items": [
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "pubDate": "Sun, 06 Dec 2026 21:42:49 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "pubDate": "Sun, 06 Dec 2026 21:03:40 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "pubDate": "Sun, 06 Dec 2026 20:29:22 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "pubDate": "Sun, 06 Dec 2026 17:05:00 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "pubDate": "Sun, 06 Dec 2026 16:32:36 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "pubDate": "Sun, 06 Dec 2026 16:00:00 +0000",
+      "source": "techcrunch.com"
+    },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -83,42 +119,6 @@
       "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
       "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
       "pubDate": "Fri, 04 Dec 2026 14:29:53 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Data centers and startups face big changes with new permitting bill",
-      "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-      "pubDate": "Fri, 04 Dec 2026 14:14:01 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-      "pubDate": "Fri, 04 Dec 2026 08:50:43 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "pubDate": "Fri, 04 Dec 2026 00:38:56 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "pubDate": "Fri, 04 Dec 2026 00:35:52 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "pubDate": "Fri, 04 Dec 2026 00:14:12 +0000",
       "source": "techcrunch.com"
     },
     {

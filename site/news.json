@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-08T03:55:00.375015+00:00",
+  "updatedAt": "2026-12-08T15:04:05.758629+00:00",
   "items": [
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "pubDate": "Tue, 08 Dec 2026 15:01:22 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+      "link": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+      "pubDate": "Tue, 08 Dec 2026 14:56:14 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "The Commodore Callback is the coolest and most functional flip phone",
+      "link": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
+      "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Move over lithium-ion. Thermal batteries are heating up.",
+      "link": "https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/",
+      "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
+      "source": "techcrunch.com"
+    },
     {
       "title": "Instinct and DoorDash team up for agent-led deliveries",
       "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
@@ -86,159 +122,123 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "pubDate": "Mon, 07 Dec 2026 14:09:15 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "pubDate": "Mon, 07 Dec 2026 14:00:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "pubDate": "Mon, 07 Dec 2026 13:00:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "pubDate": "Sun, 06 Dec 2026 21:42:49 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "pubDate": "Sun, 06 Dec 2026 21:03:40 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "pubDate": "Sun, 06 Dec 2026 20:29:22 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
-      "link": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
-      "pubDate": "Tue, 08 Dec 2026 00:15:08 +0000",
+      "title": "Best Laptops for College Students (2026): MacBooks and Beyond",
+      "link": "https://www.wired.com/story/best-college-laptops/",
+      "pubDate": "Tue, 08 Dec 2026 14:30:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club",
-      "link": "https://www.wired.com/story/farmers-dog-food-treats-review-impressions/",
-      "pubDate": "Mon, 07 Dec 2026 22:01:05 +0000",
+      "title": "Commodore Callback 8020 Review: Nostalgic Charm, Real Friction",
+      "link": "https://www.wired.com/review/commodore-callback-8020/",
+      "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
-      "link": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
-      "pubDate": "Mon, 07 Dec 2026 21:50:54 +0000",
+      "title": "A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot",
+      "link": "https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/",
+      "pubDate": "Tue, 08 Dec 2026 12:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
-      "link": "https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/",
-      "pubDate": "Mon, 07 Dec 2026 19:39:53 +0000",
+      "title": "The Best Laptop Backpacks for Work, Travel, and More (2026)",
+      "link": "https://www.wired.com/story/best-laptop-backpacks/",
+      "pubDate": "Tue, 08 Dec 2026 11:45:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "How a Secret Longevity Project in Bhutan Fell Apart",
-      "link": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
-      "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "title": "Hinge’s CEO Wants You to Get Offline",
+      "link": "https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/",
+      "pubDate": "Tue, 08 Dec 2026 11:30:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
-      "link": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
-      "pubDate": "Mon, 07 Dec 2026 11:30:00 +0000",
+      "title": "The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them",
+      "link": "https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+      "pubDate": "Tue, 08 Dec 2026 11:30:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
-      "link": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
-      "pubDate": "Mon, 07 Dec 2026 11:30:00 +0000",
+      "title": "Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever",
+      "link": "https://www.wired.com/review/yoto-player-mini-4th-gen/",
+      "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
-      "link": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
-      "pubDate": "Mon, 07 Dec 2026 11:00:00 +0000",
+      "title": "The Data Center Industry Promises It’s Going to Do Better",
+      "link": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
+      "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
-      "link": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
-      "pubDate": "Mon, 07 Dec 2026 11:00:00 +0000",
+      "title": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial",
+      "link": "https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/",
+      "pubDate": "Tue, 08 Dec 2026 10:30:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "The Best Portable CD Players (2026)",
-      "link": "https://www.wired.com/story/best-portable-cd-player/",
-      "pubDate": "Mon, 07 Dec 2026 11:00:00 +0000",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "pubDate": "Tue, 08 Dec 2026 08:53:06 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep",
-      "link": "https://www.wired.com/story/the-best-organic-mattresses/",
-      "pubDate": "Mon, 07 Dec 2026 10:38:00 +0000",
+      "title": "Wayfair Coupons: Up to 80% Off December 2026",
+      "link": "https://www.wired.com/story/wayfair-promo-code/",
+      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "pubDate": "Sun, 06 Dec 2026 12:00:00 +0000",
+      "title": "NordVPN Coupons: 75% Off + 3 Months Free",
+      "link": "https://www.wired.com/story/nordvpn-coupon/",
+      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
-      "link": "https://www.wired.com/gallery/the-best-space-heaters/",
-      "pubDate": "Sun, 06 Dec 2026 11:30:00 +0000",
+      "title": "50% Off DoorDash Promo Code | December 2026",
+      "link": "https://www.wired.com/story/doordash-promo-code/",
+      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
-      "link": "https://www.wired.com/review/akai-mpc-sample/",
-      "pubDate": "Sun, 06 Dec 2026 11:05:00 +0000",
+      "title": "Paramount+ Coupon Codes and Deals for 2026",
+      "link": "https://www.wired.com/story/paramount-plus-coupon-code/",
+      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
-      "link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
-      "pubDate": "Sun, 06 Dec 2026 10:30:00 +0000",
+      "title": "Peacock Promo Codes: 40% Off December 2026",
+      "link": "https://www.wired.com/story/peacock-promo-code/",
+      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
-      "link": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
-      "pubDate": "Sun, 06 Dec 2026 10:00:00 +0000",
+      "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+      "link": "https://www.wired.com/story/ulta-coupon/",
+      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-      "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000",
+      "title": "Home Depot Promo Codes: 30% Off in December 2026",
+      "link": "https://www.wired.com/story/home-depot-promo-code/",
+      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
-      "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
-      "pubDate": "Sat, 05 Dec 2026 12:00:00 +0000",
+      "title": "Nike Promo Codes and Discounts: 30% for December 2026",
+      "link": "https://www.wired.com/story/nike-promo-code/",
+      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-      "link": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
-      "pubDate": "Sat, 05 Dec 2026 11:30:00 +0000",
+      "title": "LG Promo Code: 20% Off for December 2026",
+      "link": "https://www.wired.com/story/lg-promo-code/",
+      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
-      "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
-      "pubDate": "Sat, 05 Dec 2026 11:00:00 +0000",
+      "title": "Dell Coupon Codes: 20% Off for December 2026",
+      "link": "https://www.wired.com/story/dell-coupon-code/",
+      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     }
   ],

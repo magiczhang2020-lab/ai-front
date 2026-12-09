@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-09T01:33:08.839479+00:00",
+  "updatedAt": "2026-12-09T14:00:15.778460+00:00",
   "items": [
+    {
+      "title": "Spotify lays off 400 people as part of broad restructuring exercise",
+      "link": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+      "pubDate": "Wed, 09 Dec 2026 12:15:01 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "pubDate": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+      "link": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+      "pubDate": "Wed, 09 Dec 2026 10:00:00 +0000",
+      "source": "techcrunch.com"
+    },
     {
       "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
       "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
@@ -8,7 +26,7 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "pubDate": "Tue, 08 Dec 2026 23:06:51 +0000",
       "source": "techcrunch.com"
@@ -104,141 +122,123 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Roblox brings its AI game-creation tool Build to the US",
-      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "pubDate": "Tue, 08 Dec 2026 15:41:08 +0000",
-      "source": "techcrunch.com"
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "pubDate": "Wed, 09 Dec 2026 13:00:00 +0000",
+      "source": "wired.com"
     },
     {
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "pubDate": "Tue, 08 Dec 2026 15:01:22 +0000",
-      "source": "techcrunch.com"
+      "title": "The Best Motorola Phones, From Signature 27 to Razr (2026)",
+      "link": "https://www.wired.com/story/best-motorola-phones/",
+      "pubDate": "Wed, 09 Dec 2026 12:15:00 +0000",
+      "source": "wired.com"
     },
     {
-      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
-      "link": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
-      "pubDate": "Tue, 08 Dec 2026 14:56:14 +0000",
-      "source": "techcrunch.com"
+      "title": "He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter",
+      "link": "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
+      "pubDate": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
+      "link": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
+      "pubDate": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "AirPods Pro 3 Are Still at Their Black Friday Price",
+      "link": "https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/",
+      "pubDate": "Wed, 09 Dec 2026 11:45:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "pubDate": "Wed, 09 Dec 2026 11:45:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of",
+      "link": "https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/",
+      "pubDate": "Wed, 09 Dec 2026 11:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value",
+      "link": "https://www.wired.com/review/lectric-xpedition2/",
+      "pubDate": "Wed, 09 Dec 2026 10:34:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Rover Promo Codes and Referral Deals for December 2026",
+      "link": "https://www.wired.com/story/rover-promo-code/",
+      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Best Buy Discount Codes: 60% Off",
+      "link": "https://www.wired.com/story/best-buy-discount-code/",
+      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Walmart Promo Codes: 20% Off for December 2026",
+      "link": "https://www.wired.com/story/top-walmart-promo-codes/",
+      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Udemy Coupon Codes: 20% Off December 2026",
+      "link": "https://www.wired.com/story/udemy-promo-code/",
+      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Instacart Promo Code: $15 Off | December 2026",
+      "link": "https://www.wired.com/story/instacart-promo/code/",
+      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Expedia Coupons: 50% Off",
+      "link": "https://www.wired.com/story/expedia-coupon/",
+      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Whoop Promo Codes: 20% Off This December 2026",
+      "link": "https://www.wired.com/story/whoop-promo-code/",
+      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "eBay Coupons: 20% Off in December 2026",
+      "link": "https://www.wired.com/story/ebay-coupon-code/",
+      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Casetify Promo Codes | 15% Off December 2026",
+      "link": "https://www.wired.com/story/casetify-promo-code/",
+      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Braun Promo Codes: 15% Off December 2026",
+      "link": "https://www.wired.com/story/braun-promo-code/",
+      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "HP Coupon Codes and Deals December 2026",
+      "link": "https://www.wired.com/story/hp-coupon-code/",
+      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
     },
     {
       "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
       "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
       "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Best Laptops for College Students (2026): MacBooks and Beyond",
-      "link": "https://www.wired.com/story/best-college-laptops/",
-      "pubDate": "Tue, 08 Dec 2026 14:30:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Commodore Callback 8020 Review: Nostalgic Charm, Real Friction",
-      "link": "https://www.wired.com/review/commodore-callback-8020/",
-      "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot",
-      "link": "https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/",
-      "pubDate": "Tue, 08 Dec 2026 12:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "The Best Laptop Backpacks for Work, Travel, and More (2026)",
-      "link": "https://www.wired.com/story/best-laptop-backpacks/",
-      "pubDate": "Tue, 08 Dec 2026 11:45:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Hinge’s CEO Wants You to Get Offline",
-      "link": "https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/",
-      "pubDate": "Tue, 08 Dec 2026 11:30:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them",
-      "link": "https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
-      "pubDate": "Tue, 08 Dec 2026 11:30:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever",
-      "link": "https://www.wired.com/review/yoto-player-mini-4th-gen/",
-      "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "The Data Center Industry Promises It’s Going to Do Better",
-      "link": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
-      "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial",
-      "link": "https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/",
-      "pubDate": "Tue, 08 Dec 2026 10:30:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-      "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-      "pubDate": "Tue, 08 Dec 2026 08:53:06 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Home Depot Promo Codes: 30% Off in December 2026",
-      "link": "https://www.wired.com/story/home-depot-promo-code/",
-      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "LG Promo Code: 20% Off for December 2026",
-      "link": "https://www.wired.com/story/lg-promo-code/",
-      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Chewy Promo Codes: 50% Off December 2026",
-      "link": "https://www.wired.com/story/chewy-promo-code/",
-      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Dell Coupon Codes: 20% Off for December 2026",
-      "link": "https://www.wired.com/story/dell-coupon-code/",
-      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "50% Off DoorDash Promo Code | December 2026",
-      "link": "https://www.wired.com/story/doordash-promo-code/",
-      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Paramount+ Coupon Codes and Deals for 2026",
-      "link": "https://www.wired.com/story/paramount-plus-coupon-code/",
-      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Peacock Promo Codes: 40% Off December 2026",
-      "link": "https://www.wired.com/story/peacock-promo-code/",
-      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Wayfair Coupons: Up to 80% Off December 2026",
-      "link": "https://www.wired.com/story/wayfair-promo-code/",
-      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "NordVPN Coupons: 75% Off + 3 Months Free",
-      "link": "https://www.wired.com/story/nordvpn-coupon/",
-      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     }
   ],

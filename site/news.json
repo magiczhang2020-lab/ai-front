@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-10T05:22:10.380433+00:00",
+  "updatedAt": "2026-12-10T21:43:20.837725+00:00",
   "items": [
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "pubDate": "Thu, 10 Dec 2026 21:20:03 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "pubDate": "Thu, 10 Dec 2026 21:14:59 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+      "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "pubDate": "Thu, 10 Dec 2026 21:09:57 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "pubDate": "Thu, 10 Dec 2026 21:09:39 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Allstate’s website is down again, while agents complain of continued outages",
+      "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+      "pubDate": "Thu, 10 Dec 2026 19:18:10 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "pubDate": "Thu, 10 Dec 2026 18:49:39 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+      "link": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+      "pubDate": "Thu, 10 Dec 2026 17:00:00 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "pubDate": "Thu, 10 Dec 2026 16:39:55 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+      "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+      "pubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "pubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "pubDate": "Thu, 10 Dec 2026 15:20:13 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "pubDate": "Thu, 10 Dec 2026 14:58:02 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+      "link": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "pubDate": "Thu, 10 Dec 2026 14:00:00 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+      "link": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+      "pubDate": "Thu, 10 Dec 2026 13:00:08 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Uber launches EV charging features to get more drivers to go electric",
+      "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
+      "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
+      "source": "techcrunch.com"
+    },
     {
       "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
       "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
@@ -26,219 +122,123 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "pubDate": "Wed, 09 Dec 2026 21:48:56 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
-      "link": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
-      "pubDate": "Wed, 09 Dec 2026 21:43:58 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "pubDate": "Wed, 09 Dec 2026 21:17:22 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "pubDate": "Wed, 09 Dec 2026 20:53:13 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "You might be able to get an iPhone Duo for the holidays after all",
-      "link": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
-      "pubDate": "Wed, 09 Dec 2026 20:21:26 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "AI’s Jevons paradox may be losing steam",
-      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "pubDate": "Wed, 09 Dec 2026 20:04:30 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-      "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-      "pubDate": "Wed, 09 Dec 2026 19:11:23 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "pubDate": "Wed, 09 Dec 2026 19:00:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "pubDate": "Wed, 09 Dec 2026 17:50:19 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "pubDate": "Wed, 09 Dec 2026 17:47:47 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "pubDate": "Wed, 09 Dec 2026 17:00:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-      "link": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-      "pubDate": "Wed, 09 Dec 2026 16:44:28 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-      "link": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-      "pubDate": "Wed, 09 Dec 2026 16:33:45 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-      "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-      "pubDate": "Wed, 09 Dec 2026 16:30:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "pubDate": "Wed, 09 Dec 2026 15:25:26 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "pubDate": "Wed, 09 Dec 2026 14:30:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-      "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-      "pubDate": "Wed, 09 Dec 2026 22:45:59 +0000",
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "pubDate": "Thu, 10 Dec 2026 20:31:32 +0000",
       "source": "wired.com"
     },
     {
-      "title": "‘Dune: Part Three’ Review: This Movie Offers Plenty of Vibes—and Not Much Else",
-      "link": "https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/",
-      "pubDate": "Wed, 09 Dec 2026 22:00:00 +0000",
+      "title": "Is Nvidia Too Big to Fail?",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
+      "pubDate": "Thu, 10 Dec 2026 19:58:19 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Howard Lutnick Is About to Sit in the Hot Seat",
-      "link": "https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/",
-      "pubDate": "Wed, 09 Dec 2026 22:00:00 +0000",
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "pubDate": "Thu, 10 Dec 2026 18:38:50 +0000",
       "source": "wired.com"
     },
     {
-      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "pubDate": "Wed, 09 Dec 2026 21:00:00 +0000",
+      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "link": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "pubDate": "Thu, 10 Dec 2026 14:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-      "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-      "pubDate": "Wed, 09 Dec 2026 19:45:00 +0000",
+      "title": "Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face",
+      "link": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
+      "pubDate": "Thu, 10 Dec 2026 14:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
-      "link": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
-      "pubDate": "Wed, 09 Dec 2026 17:25:52 +0000",
+      "title": "The Best Last-Minute Gifts You Can Get Delivered in Hours, Not Days",
+      "link": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
+      "pubDate": "Thu, 10 Dec 2026 12:30:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
-      "link": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
-      "pubDate": "Wed, 09 Dec 2026 14:02:25 +0000",
+      "title": "Meta Muse Charm Review: Spectacularly Pointless",
+      "link": "https://www.wired.com/review/meta-muse-charm/",
+      "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
-      "link": "https://www.wired.com/review/amazon-bee-eclipse/",
-      "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+      "title": "The 5 Best Lightweight Laptops (2026): Quality Without Compromise",
+      "link": "https://www.wired.com/story/the-best-lightweight-laptops/",
+      "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "pubDate": "Wed, 09 Dec 2026 13:00:00 +0000",
+      "title": "Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026)",
+      "link": "https://www.wired.com/gallery/gifts-for-gym-bros-2026/",
+      "pubDate": "Thu, 10 Dec 2026 11:35:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "The Best Motorola Phones, From Signature 27 to Razr (2026)",
-      "link": "https://www.wired.com/story/best-motorola-phones/",
-      "pubDate": "Wed, 09 Dec 2026 12:15:00 +0000",
+      "title": "Best Bluetooth Speaker (2026): JBL, Sonos, Marshall, and More",
+      "link": "https://www.wired.com/story/best-bluetooth-speakers/",
+      "pubDate": "Thu, 10 Dec 2026 11:30:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter",
-      "link": "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
-      "pubDate": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "title": "The 12 Best Gifts for Music Lovers",
+      "link": "https://www.wired.com/story/the-12-best-gifts-for-music-lovers/",
+      "pubDate": "Thu, 10 Dec 2026 10:30:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
-      "link": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
-      "pubDate": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "title": "My Go-To Travel Outfit From Comfrt Is Half-Price",
+      "link": "https://www.wired.com/story/comfrt-airplane-mode-deal/",
+      "pubDate": "Thu, 10 Dec 2026 10:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
-      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-      "pubDate": "Wed, 09 Dec 2026 11:45:00 +0000",
+      "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+      "link": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "AirPods Pro 3 Are Still at Their Black Friday Price",
-      "link": "https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/",
-      "pubDate": "Wed, 09 Dec 2026 11:45:00 +0000",
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of",
-      "link": "https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/",
-      "pubDate": "Wed, 09 Dec 2026 11:00:00 +0000",
+      "title": "Sam's Club Promo Codes and Membership Deals for December 2026",
+      "link": "https://www.wired.com/story/sams-club-coupon/",
+      "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value",
-      "link": "https://www.wired.com/review/lectric-xpedition2/",
-      "pubDate": "Wed, 09 Dec 2026 10:34:00 +0000",
+      "title": "Naturepedic Promo Codes: Get 20% Off Plus Free Pillows",
+      "link": "https://www.wired.com/story/naturepedic-promo-code/",
+      "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Rover Promo Codes and Referral Deals for December 2026",
-      "link": "https://www.wired.com/story/rover-promo-code/",
-      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "title": "Lovehoney Coupon Offers: 70% Off",
+      "link": "https://www.wired.com/story/lovehoney-discount-code/",
+      "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Walmart Promo Codes: 20% Off for December 2026",
-      "link": "https://www.wired.com/story/top-walmart-promo-codes/",
-      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "title": "Ruggable Discount Code: 30% Off Rugs | December 2026",
+      "link": "https://www.wired.com/story/ruggable-discount-code/",
+      "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Udemy Coupon Codes: 20% Off December 2026",
-      "link": "https://www.wired.com/story/udemy-promo-code/",
-      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "title": "Chirp Discount Codes: 67% Off",
+      "link": "https://www.wired.com/story/chirp-discount-code/",
+      "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Instacart Promo Code: $15 Off | December 2026",
-      "link": "https://www.wired.com/story/instacart-promo/code/",
-      "pubDate": "Wed, 09 Dec 2026 06:00:00 +0000",
+      "title": "Barkbox Promo Codes and Discounts: Up to 50% Off",
+      "link": "https://www.wired.com/story/barkbox-promo-code/",
+      "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     }
   ],

@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-10T21:43:20.837725+00:00",
+  "updatedAt": "2026-12-11T11:16:58.761355+00:00",
   "items": [
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "pubDate": "Fri, 11 Dec 2026 07:41:20 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "pubDate": "Fri, 11 Dec 2026 06:13:00 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "pubDate": "Fri, 11 Dec 2026 00:55:42 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "It shouldn’t be this easy to launch an online smear campaign",
+      "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "pubDate": "Thu, 10 Dec 2026 23:08:36 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+      "pubDate": "Thu, 10 Dec 2026 22:56:36 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "pubDate": "Thu, 10 Dec 2026 22:26:15 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+      "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+      "pubDate": "Thu, 10 Dec 2026 21:58:08 +0000",
+      "source": "techcrunch.com"
+    },
     {
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
@@ -14,7 +56,7 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
       "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
       "pubDate": "Thu, 10 Dec 2026 21:09:57 +0000",
       "source": "techcrunch.com"
@@ -80,165 +122,123 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
-      "link": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-      "pubDate": "Thu, 10 Dec 2026 13:00:08 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Uber launches EV charging features to get more drivers to go electric",
-      "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
-      "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "pubDate": "Thu, 10 Dec 2026 02:00:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "pubDate": "Thu, 10 Dec 2026 00:38:14 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "pubDate": "Wed, 09 Dec 2026 22:26:39 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "pubDate": "Wed, 09 Dec 2026 22:19:32 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "pubDate": "Thu, 10 Dec 2026 20:31:32 +0000",
+      "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
+      "link": "https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/",
+      "pubDate": "Fri, 11 Dec 2026 10:30:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Is Nvidia Too Big to Fail?",
-      "link": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
-      "pubDate": "Thu, 10 Dec 2026 19:58:19 +0000",
+      "title": "Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back",
+      "link": "https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/",
+      "pubDate": "Fri, 11 Dec 2026 10:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "pubDate": "Thu, 10 Dec 2026 18:38:50 +0000",
+      "title": "Hydrow Discount Code: Save Up to $150 | December 2026",
+      "link": "https://www.wired.com/story/hydrow-discount-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-      "link": "https://www.wired.com/story/flora-ai-ivy-agent/",
-      "pubDate": "Thu, 10 Dec 2026 14:00:00 +0000",
+      "title": "HelloFresh Promo Codes: 55% Off for December 2026",
+      "link": "https://www.wired.com/story/hellofresh-coupon/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face",
-      "link": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
-      "pubDate": "Thu, 10 Dec 2026 14:00:00 +0000",
+      "title": "Birdfy Discount Codes: 15% Off Sitewide",
+      "link": "https://www.wired.com/story/birdfy-discount-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "The Best Last-Minute Gifts You Can Get Delivered in Hours, Not Days",
-      "link": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
-      "pubDate": "Thu, 10 Dec 2026 12:30:00 +0000",
+      "title": "AirDoctor Coupon Codes: 40% Off | December 2026",
+      "link": "https://www.wired.com/story/airdoctor-coupon-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Meta Muse Charm Review: Spectacularly Pointless",
-      "link": "https://www.wired.com/review/meta-muse-charm/",
-      "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+      "title": "Priceline Promo Codes & Coupons: 10% Off December 2026",
+      "link": "https://www.wired.com/story/priceline-promo-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "The 5 Best Lightweight Laptops (2026): Quality Without Compromise",
-      "link": "https://www.wired.com/story/the-best-lightweight-laptops/",
-      "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+      "title": "Hotels.com Coupon Codes: 50% Off for December 2026",
+      "link": "https://www.wired.com/story/hotels-com-coupon/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026)",
-      "link": "https://www.wired.com/gallery/gifts-for-gym-bros-2026/",
-      "pubDate": "Thu, 10 Dec 2026 11:35:00 +0000",
+      "title": "Lego Promo Code | 20% Off December 2026",
+      "link": "https://www.wired.com/story/lego-promo-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Best Bluetooth Speaker (2026): JBL, Sonos, Marshall, and More",
-      "link": "https://www.wired.com/story/best-bluetooth-speakers/",
-      "pubDate": "Thu, 10 Dec 2026 11:30:00 +0000",
+      "title": "Acer Promo Codes: 40% Off",
+      "link": "https://www.wired.com/story/acer-promo-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "The 12 Best Gifts for Music Lovers",
-      "link": "https://www.wired.com/story/the-12-best-gifts-for-music-lovers/",
-      "pubDate": "Thu, 10 Dec 2026 10:30:00 +0000",
+      "title": "Logitech Promo Codes and Deals: Up to $100 Off",
+      "link": "https://www.wired.com/story/logitech-promo-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "My Go-To Travel Outfit From Comfrt Is Half-Price",
-      "link": "https://www.wired.com/story/comfrt-airplane-mode-deal/",
-      "pubDate": "Thu, 10 Dec 2026 10:00:00 +0000",
+      "title": "PlayStation Discount Code: 15% Off | December 2026",
+      "link": "https://www.wired.com/story/playstation-discount-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
-      "link": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
-      "pubDate": "Thu, 10 Dec 2026 08:00:00 +0000",
+      "title": "L.L.Bean Promo Codes and Coupons: 75% Off",
+      "link": "https://www.wired.com/story/ll-bean-promo-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-      "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "pubDate": "Thu, 10 Dec 2026 08:00:00 +0000",
+      "title": "Western Digital Promo Code: 15% Off",
+      "link": "https://www.wired.com/story/western-digital-promo-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Sam's Club Promo Codes and Membership Deals for December 2026",
-      "link": "https://www.wired.com/story/sams-club-coupon/",
-      "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
+      "title": "Maytag Promo Codes: 15% Off Appliances",
+      "link": "https://www.wired.com/story/maytag-promo-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Naturepedic Promo Codes: Get 20% Off Plus Free Pillows",
-      "link": "https://www.wired.com/story/naturepedic-promo-code/",
-      "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
+      "title": "Fanatics Promo Code: 10% Off",
+      "link": "https://www.wired.com/story/fanatics-promo-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Lovehoney Coupon Offers: 70% Off",
-      "link": "https://www.wired.com/story/lovehoney-discount-code/",
-      "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
+      "title": "Womanizer Coupons: Save 15% in December 2026",
+      "link": "https://www.wired.com/story/womanizer-coupon/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Ruggable Discount Code: 30% Off Rugs | December 2026",
-      "link": "https://www.wired.com/story/ruggable-discount-code/",
-      "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
+      "title": "ExpressVPN Coupons: 80% Off",
+      "link": "https://www.wired.com/story/expressvpn-coupons/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Chirp Discount Codes: 67% Off",
-      "link": "https://www.wired.com/story/chirp-discount-code/",
-      "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
+      "title": "Ring Promo Code: 50% Off",
+      "link": "https://www.wired.com/story/ring-promo-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Barkbox Promo Codes and Discounts: Up to 50% Off",
-      "link": "https://www.wired.com/story/barkbox-promo-code/",
-      "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
+      "title": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
+      "link": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/",
+      "pubDate": "Fri, 11 Dec 2026 04:42:52 +0000",
       "source": "wired.com"
     }
   ],

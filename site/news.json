@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-11T11:16:58.761355+00:00",
+  "updatedAt": "2026-12-12T04:54:14.126346+00:00",
   "items": [
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "pubDate": "Sat, 12 Dec 2026 00:11:21 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "pubDate": "Fri, 11 Dec 2026 20:57:05 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "pubDate": "Fri, 11 Dec 2026 18:35:40 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+      "pubDate": "Fri, 11 Dec 2026 17:45:13 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "pubDate": "Fri, 11 Dec 2026 16:10:27 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "pubDate": "Fri, 11 Dec 2026 16:05:06 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Jensen Huang had another bad day in Congress",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "pubDate": "Fri, 11 Dec 2026 15:59:27 +0000",
+      "source": "techcrunch.com"
+    },
     {
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
@@ -26,8 +68,8 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-      "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+      "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+      "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
       "pubDate": "Thu, 10 Dec 2026 22:56:36 +0000",
       "source": "techcrunch.com"
     },
@@ -80,46 +122,34 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-      "link": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-      "pubDate": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "source": "techcrunch.com"
+      "title": "Here’s How to Observe the Andromeda Galaxy This Weekend",
+      "link": "https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/",
+      "pubDate": "Fri, 11 Dec 2026 19:24:02 +0000",
+      "source": "wired.com"
     },
     {
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "pubDate": "Thu, 10 Dec 2026 16:39:55 +0000",
-      "source": "techcrunch.com"
+      "title": "What Counts As a Measles Death?",
+      "link": "https://www.wired.com/story/what-counts-as-a-measles-death/",
+      "pubDate": "Fri, 11 Dec 2026 17:23:37 +0000",
+      "source": "wired.com"
     },
     {
-      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
-      "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-      "pubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
-      "source": "techcrunch.com"
+      "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+      "link": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+      "pubDate": "Fri, 11 Dec 2026 16:50:02 +0000",
+      "source": "wired.com"
     },
     {
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "pubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
-      "source": "techcrunch.com"
+      "title": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
+      "link": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
+      "pubDate": "Fri, 11 Dec 2026 14:26:56 +0000",
+      "source": "wired.com"
     },
     {
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "pubDate": "Thu, 10 Dec 2026 15:20:13 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "pubDate": "Thu, 10 Dec 2026 14:58:02 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
-      "link": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
-      "pubDate": "Thu, 10 Dec 2026 14:00:00 +0000",
-      "source": "techcrunch.com"
+      "title": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
+      "link": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
+      "pubDate": "Fri, 11 Dec 2026 12:00:00 +0000",
+      "source": "wired.com"
     },
     {
       "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
@@ -131,30 +161,6 @@
       "title": "Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back",
       "link": "https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/",
       "pubDate": "Fri, 11 Dec 2026 10:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Hydrow Discount Code: Save Up to $150 | December 2026",
-      "link": "https://www.wired.com/story/hydrow-discount-code/",
-      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "HelloFresh Promo Codes: 55% Off for December 2026",
-      "link": "https://www.wired.com/story/hellofresh-coupon/",
-      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Birdfy Discount Codes: 15% Off Sitewide",
-      "link": "https://www.wired.com/story/birdfy-discount-code/",
-      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "AirDoctor Coupon Codes: 40% Off | December 2026",
-      "link": "https://www.wired.com/story/airdoctor-coupon-code/",
-      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
@@ -176,8 +182,26 @@
       "source": "wired.com"
     },
     {
-      "title": "Acer Promo Codes: 40% Off",
-      "link": "https://www.wired.com/story/acer-promo-code/",
+      "title": "HelloFresh Promo Codes: 55% Off for December 2026",
+      "link": "https://www.wired.com/story/hellofresh-coupon/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "AirDoctor Coupon Codes: 40% Off | December 2026",
+      "link": "https://www.wired.com/story/airdoctor-coupon-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Birdfy Discount Codes: 15% Off Sitewide",
+      "link": "https://www.wired.com/story/birdfy-discount-code/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Hydrow Discount Code: Save Up to $150 | December 2026",
+      "link": "https://www.wired.com/story/hydrow-discount-code/",
       "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
@@ -200,12 +224,6 @@
       "source": "wired.com"
     },
     {
-      "title": "Western Digital Promo Code: 15% Off",
-      "link": "https://www.wired.com/story/western-digital-promo-code/",
-      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
       "title": "Maytag Promo Codes: 15% Off Appliances",
       "link": "https://www.wired.com/story/maytag-promo-code/",
       "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
@@ -221,24 +239,6 @@
       "title": "Womanizer Coupons: Save 15% in December 2026",
       "link": "https://www.wired.com/story/womanizer-coupon/",
       "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "ExpressVPN Coupons: 80% Off",
-      "link": "https://www.wired.com/story/expressvpn-coupons/",
-      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Ring Promo Code: 50% Off",
-      "link": "https://www.wired.com/story/ring-promo-code/",
-      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
-      "link": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/",
-      "pubDate": "Fri, 11 Dec 2026 04:42:52 +0000",
       "source": "wired.com"
     }
   ],

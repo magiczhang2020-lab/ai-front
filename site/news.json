@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-12T20:18:52.951775+00:00",
+  "updatedAt": "2026-12-13T08:56:34.813596+00:00",
   "items": [
+    {
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "pubDate": "Sat, 12 Dec 2026 22:10:44 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "pubDate": "Sat, 12 Dec 2026 20:50:56 +0000",
+      "source": "techcrunch.com"
+    },
     {
       "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
       "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
@@ -110,18 +122,6 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-      "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
-      "pubDate": "Thu, 10 Dec 2026 22:26:15 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
-      "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-      "pubDate": "Thu, 10 Dec 2026 21:58:08 +0000",
-      "source": "techcrunch.com"
-    },
-    {
       "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
       "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
       "pubDate": "Sat, 12 Dec 2026 13:00:00 +0000",
@@ -158,18 +158,6 @@
       "source": "wired.com"
     },
     {
-      "title": "Uber Eats Promo Codes: $15 Off│December 2026",
-      "link": "https://www.wired.com/story/uber-eats-promo-code/",
-      "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Adorama Camera Coupon Codes & Promo Codes: December 2026",
-      "link": "https://www.wired.com/story/adorama-promo-code/",
-      "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
       "title": "Sportsman's Warehouse Promo Code: Save in December 2026",
       "link": "https://www.wired.com/story/sportsmans-warehouse-promo-code/",
       "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
@@ -178,12 +166,6 @@
     {
       "title": "Booking.com Promo Codes: 20% Off | December 2026",
       "link": "https://www.wired.com/story/booking-com-promo-code/",
-      "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Anker Solix Discount Code: 5% Off",
-      "link": "https://www.wired.com/story/anker-solix-discount-code/",
       "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
@@ -200,14 +182,44 @@
       "source": "wired.com"
     },
     {
+      "title": "Staples Promo Codes 40% Off in December 2026",
+      "link": "https://www.wired.com/story/staples-promo-codes/",
+      "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Uber Eats Promo Codes: $15 Off│December 2026",
+      "link": "https://www.wired.com/story/uber-eats-promo-code/",
+      "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
       "title": "We-Vibe Discount Codes and Deals: Up to 60% Off",
       "link": "https://www.wired.com/story/we-vibe-discount-code/",
       "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Staples Promo Codes 40% Off in December 2026",
-      "link": "https://www.wired.com/story/staples-promo-codes/",
+      "title": "Anker Solix Discount Code: 5% Off",
+      "link": "https://www.wired.com/story/anker-solix-discount-code/",
+      "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Adorama Camera Coupon Codes & Promo Codes: December 2026",
+      "link": "https://www.wired.com/story/adorama-promo-code/",
+      "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Walgreens Photo Coupons: Up to 70% Off This December 2026",
+      "link": "https://www.wired.com/story/walgreens-photo-coupon/",
+      "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "50% Off Blue Apron Promo Codes | December 2026",
+      "link": "https://www.wired.com/story/blue-apron-coupon/",
       "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     },
@@ -226,18 +238,6 @@
     {
       "title": "Ancestry Coupons│50% Off│December 2026",
       "link": "https://www.wired.com/story/ancestry-coupon-codes/",
-      "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Herman Miller Promo Codes: 40% Off December 2026",
-      "link": "https://www.wired.com/story/herman-miller-promo-code/",
-      "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Walgreens Photo Coupons: Up to 70% Off This December 2026",
-      "link": "https://www.wired.com/story/walgreens-photo-coupon/",
       "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
       "source": "wired.com"
     }

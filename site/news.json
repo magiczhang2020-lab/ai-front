@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-18T19:24:02.367191+00:00",
+  "updatedAt": "2026-12-18T23:15:28.294306+00:00",
   "items": [
+    {
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "pubDate": "Fri, 18 Dec 2026 22:30:13 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "pubDate": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "pubDate": "Fri, 18 Dec 2026 20:48:26 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "pubDate": "Fri, 18 Dec 2026 19:29:10 +0000",
+      "source": "techcrunch.com"
+    },
     {
       "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
       "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
@@ -62,7 +86,7 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "title": "Small pipes could be a big business — if Autofac can automate it",
       "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "pubDate": "Thu, 17 Dec 2026 19:30:32 +0000",
       "source": "techcrunch.com"
@@ -74,7 +98,7 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "pubDate": "Thu, 17 Dec 2026 18:29:37 +0000",
       "source": "techcrunch.com"
@@ -98,28 +122,10 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "pubDate": "Thu, 17 Dec 2026 17:42:57 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-      "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-      "pubDate": "Thu, 17 Dec 2026 17:30:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-      "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "source": "techcrunch.com"
+      "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+      "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
+      "pubDate": "Fri, 18 Dec 2026 22:30:00 +0000",
+      "source": "wired.com"
     },
     {
       "title": "A Kill Switch for AI Chips Is a Security Nightmare",
@@ -233,12 +239,6 @@
       "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
       "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
       "pubDate": "Thu, 17 Dec 2026 18:16:09 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-      "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
       "source": "wired.com"
     }
   ],

@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-18T23:15:28.294306+00:00",
+  "updatedAt": "2026-12-19T03:24:31.311578+00:00",
   "items": [
+    {
+      "title": "Cybersecurity leaders are not alright",
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "pubDate": "Sat, 19 Dec 2026 02:45:00 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "What Colossal didn’t say about its dire wolves",
+      "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "pubDate": "Sat, 19 Dec 2026 01:10:18 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "pubDate": "Fri, 18 Dec 2026 23:43:27 +0000",
+      "source": "techcrunch.com"
+    },
     {
       "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
       "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
@@ -104,22 +122,10 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "pubDate": "Thu, 17 Dec 2026 18:09:35 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "pubDate": "Thu, 17 Dec 2026 18:00:31 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "pubDate": "Thu, 17 Dec 2026 18:00:08 +0000",
-      "source": "techcrunch.com"
+      "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+      "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+      "pubDate": "Fri, 18 Dec 2026 23:41:56 +0000",
+      "source": "wired.com"
     },
     {
       "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
@@ -146,14 +152,14 @@
       "source": "wired.com"
     },
     {
-      "title": "The Best Internet and Cell Phone Bundles (2026)",
-      "link": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
+      "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
+      "link": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
       "pubDate": "Fri, 18 Dec 2026 11:30:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
-      "link": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
+      "title": "The Best Internet and Cell Phone Bundles (2026)",
+      "link": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
       "pubDate": "Fri, 18 Dec 2026 11:30:00 +0000",
       "source": "wired.com"
     },
@@ -233,12 +239,6 @@
       "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
       "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
       "pubDate": "Thu, 17 Dec 2026 18:42:51 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "pubDate": "Thu, 17 Dec 2026 18:16:09 +0000",
       "source": "wired.com"
     }
   ],

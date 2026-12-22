@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-22T16:23:36.904600+00:00",
+  "updatedAt": "2026-12-22T21:45:52.843786+00:00",
   "items": [
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "pubDate": "Tue, 22 Dec 2026 21:13:30 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "pubDate": "Tue, 22 Dec 2026 20:43:51 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "pubDate": "Tue, 22 Dec 2026 20:30:12 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "pubDate": "Tue, 22 Dec 2026 17:21:13 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "pubDate": "Tue, 22 Dec 2026 16:41:50 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "pubDate": "Tue, 22 Dec 2026 16:36:21 +0000",
+      "source": "techcrunch.com"
+    },
     {
       "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
       "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
@@ -86,40 +122,16 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "pubDate": "Mon, 21 Dec 2026 16:42:11 +0000",
-      "source": "techcrunch.com"
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "pubDate": "Tue, 22 Dec 2026 18:00:43 +0000",
+      "source": "wired.com"
     },
     {
-      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-      "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-      "pubDate": "Mon, 21 Dec 2026 14:56:40 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "pubDate": "Mon, 21 Dec 2026 14:52:36 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "pubDate": "Mon, 21 Dec 2026 14:34:10 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "pubDate": "Mon, 21 Dec 2026 01:00:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "pubDate": "Sun, 20 Dec 2026 21:48:42 +0000",
-      "source": "techcrunch.com"
+      "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+      "link": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+      "pubDate": "Tue, 22 Dec 2026 17:27:10 +0000",
+      "source": "wired.com"
     },
     {
       "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
@@ -146,14 +158,14 @@
       "source": "wired.com"
     },
     {
-      "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
-      "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
       "pubDate": "Tue, 22 Dec 2026 11:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
+      "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
       "pubDate": "Tue, 22 Dec 2026 11:00:00 +0000",
       "source": "wired.com"
     },
@@ -218,12 +230,6 @@
       "source": "wired.com"
     },
     {
-      "title": "Why People Hate Data Centers This Time Around",
-      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
       "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
       "link": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
       "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
@@ -232,12 +238,6 @@
     {
       "title": "2026 Was the Year of ‘Too Big to Fire’",
       "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-      "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Rich People Can’t Buy Elections Like They Used To",
-      "link": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
       "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
       "source": "wired.com"
     }

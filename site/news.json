@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-21T18:28:52.302645+00:00",
+  "updatedAt": "2026-12-22T01:08:15.435173+00:00",
   "items": [
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "pubDate": "Mon, 21 Dec 2026 21:46:02 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "pubDate": "Mon, 21 Dec 2026 21:41:00 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "pubDate": "Mon, 21 Dec 2026 21:35:40 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "pubDate": "Mon, 21 Dec 2026 21:31:09 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "pubDate": "Mon, 21 Dec 2026 20:14:47 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "pubDate": "Mon, 21 Dec 2026 19:30:00 +0000",
+      "source": "techcrunch.com"
+    },
     {
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
@@ -20,13 +62,13 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
       "pubDate": "Mon, 21 Dec 2026 17:00:00 +0000",
       "source": "techcrunch.com"
     },
     {
-      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
       "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
       "pubDate": "Mon, 21 Dec 2026 16:42:11 +0000",
       "source": "techcrunch.com"
@@ -44,7 +86,7 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
       "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "pubDate": "Mon, 21 Dec 2026 14:34:10 +0000",
       "source": "techcrunch.com"
@@ -80,46 +122,16 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-      "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-      "pubDate": "Sun, 20 Dec 2026 17:05:00 +0000",
-      "source": "techcrunch.com"
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "pubDate": "Mon, 21 Dec 2026 21:52:38 +0000",
+      "source": "wired.com"
     },
     {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "pubDate": "Sun, 20 Dec 2026 16:10:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-      "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-      "pubDate": "Sat, 19 Dec 2026 21:26:42 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "pubDate": "Sat, 19 Dec 2026 20:43:28 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "pubDate": "Sat, 19 Dec 2026 20:05:57 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-      "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-      "pubDate": "Sat, 19 Dec 2026 18:00:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "The best gadgets to make traveling easier this holiday season",
-      "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-      "pubDate": "Sat, 19 Dec 2026 17:23:18 +0000",
-      "source": "techcrunch.com"
+      "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+      "link": "https://www.wired.com/story/best-tech-gifts-2026/",
+      "pubDate": "Mon, 21 Dec 2026 20:15:00 +0000",
+      "source": "wired.com"
     },
     {
       "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
@@ -152,6 +164,12 @@
       "source": "wired.com"
     },
     {
+      "title": "Why People Hate Data Centers This Time Around",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
       "title": "2026 Was the Year of ‘Too Big to Fire’",
       "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
       "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
@@ -170,20 +188,14 @@
       "source": "wired.com"
     },
     {
-      "title": "Why People Hate Data Centers This Time Around",
-      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
+      "link": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
       "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
       "source": "wired.com"
     },
     {
       "title": "Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog",
       "link": "https://www.wired.com/review/klipsch-flexus-core-300/",
-      "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
-      "link": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
       "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
       "source": "wired.com"
     },
@@ -227,18 +239,6 @@
       "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
       "link": "https://www.wired.com/story/best-coffee-subscription/",
       "pubDate": "Sun, 20 Dec 2026 11:06:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "pubDate": "Sun, 20 Dec 2026 10:30:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
       "source": "wired.com"
     }
   ],

@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-23T16:10:54.639249+00:00",
+  "updatedAt": "2026-12-23T21:45:03.486958+00:00",
   "items": [
+    {
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "pubDate": "Wed, 23 Dec 2026 19:27:01 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "pubDate": "Wed, 23 Dec 2026 18:51:10 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "pubDate": "Wed, 23 Dec 2026 16:43:29 +0000",
+      "source": "techcrunch.com"
+    },
     {
       "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
       "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
@@ -95,30 +119,6 @@
       "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "pubDate": "Mon, 21 Dec 2026 20:14:47 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "pubDate": "Mon, 21 Dec 2026 19:30:00 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "pubDate": "Mon, 21 Dec 2026 18:13:37 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "pubDate": "Mon, 21 Dec 2026 18:05:35 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "pubDate": "Mon, 21 Dec 2026 17:42:29 +0000",
       "source": "techcrunch.com"
     },
     {
@@ -218,14 +218,14 @@
       "source": "wired.com"
     },
     {
-      "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
-      "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
       "pubDate": "Tue, 22 Dec 2026 11:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
+      "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
       "pubDate": "Tue, 22 Dec 2026 11:00:00 +0000",
       "source": "wired.com"
     },

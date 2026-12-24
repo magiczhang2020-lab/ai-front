@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-24T09:42:21.953474+00:00",
+  "updatedAt": "2026-12-24T16:57:22.073150+00:00",
   "items": [
+    {
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "pubDate": "Thu, 24 Dec 2026 16:38:02 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "pubDate": "Thu, 24 Dec 2026 16:01:28 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "pubDate": "Thu, 24 Dec 2026 15:40:17 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "pubDate": "Thu, 24 Dec 2026 13:45:26 +0000",
+      "source": "techcrunch.com"
+    },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -92,34 +122,46 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
-      "source": "techcrunch.com"
+      "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
+      "link": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
+      "pubDate": "Thu, 24 Dec 2026 11:30:00 +0000",
+      "source": "wired.com"
     },
     {
-      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-      "pubDate": "Mon, 21 Dec 2026 21:46:02 +0000",
-      "source": "techcrunch.com"
+      "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
+      "link": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
+      "pubDate": "Thu, 24 Dec 2026 11:02:00 +0000",
+      "source": "wired.com"
     },
     {
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-      "pubDate": "Mon, 21 Dec 2026 21:41:00 +0000",
-      "source": "techcrunch.com"
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "pubDate": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "source": "wired.com"
     },
     {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "pubDate": "Mon, 21 Dec 2026 21:35:40 +0000",
-      "source": "techcrunch.com"
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "pubDate": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "source": "wired.com"
     },
     {
-      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "pubDate": "Mon, 21 Dec 2026 21:31:09 +0000",
-      "source": "techcrunch.com"
+      "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
+      "link": "https://www.wired.com/review/klh-audio-model-four/",
+      "pubDate": "Thu, 24 Dec 2026 10:45:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
+      "link": "https://www.wired.com/review/pebble-index-01/",
+      "pubDate": "Thu, 24 Dec 2026 10:30:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+      "link": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+      "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "source": "wired.com"
     },
     {
       "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
@@ -140,14 +182,14 @@
       "source": "wired.com"
     },
     {
-      "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
-      "link": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+      "title": "The Waymo Wars Are Just Beginning",
+      "link": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
       "pubDate": "Wed, 23 Dec 2026 11:00:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "The Waymo Wars Are Just Beginning",
-      "link": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+      "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+      "link": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
       "pubDate": "Wed, 23 Dec 2026 11:00:00 +0000",
       "source": "wired.com"
     },
@@ -197,48 +239,6 @@
       "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
       "link": "https://www.wired.com/story/the-best-android-tablets/",
       "pubDate": "Tue, 22 Dec 2026 12:30:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
-      "link": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/",
-      "pubDate": "Tue, 22 Dec 2026 12:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
-      "link": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
-      "pubDate": "Tue, 22 Dec 2026 11:30:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
-      "link": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
-      "pubDate": "Tue, 22 Dec 2026 11:15:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
-      "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
-      "pubDate": "Tue, 22 Dec 2026 11:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-      "pubDate": "Tue, 22 Dec 2026 11:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
-      "link": "https://www.wired.com/review/amflow-tl-carbon/",
-      "pubDate": "Tue, 22 Dec 2026 10:45:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
-      "link": "https://www.wired.com/story/best-multi-use-air-purifier/",
-      "pubDate": "Tue, 22 Dec 2026 10:35:00 +0000",
       "source": "wired.com"
     }
   ],

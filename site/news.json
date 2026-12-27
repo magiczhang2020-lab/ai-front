@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-27T17:13:23.754409+00:00",
+  "updatedAt": "2026-12-27T21:45:00.582321+00:00",
   "items": [
+    {
+      "title": "Elizabeth Holmes has a new legal team",
+      "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+      "pubDate": "Sun, 27 Dec 2026 20:46:37 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "pubDate": "Sun, 27 Dec 2026 19:32:22 +0000",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "pubDate": "Sun, 27 Dec 2026 17:18:49 +0000",
+      "source": "techcrunch.com"
+    },
     {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
@@ -104,24 +122,6 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "pubDate": "Wed, 23 Dec 2026 19:27:01 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "pubDate": "Wed, 23 Dec 2026 18:51:10 +0000",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
-      "source": "techcrunch.com"
-    },
-    {
       "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
       "link": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
       "pubDate": "Sun, 27 Dec 2026 12:00:00 +0000",
@@ -200,14 +200,14 @@
       "source": "wired.com"
     },
     {
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+      "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
       "pubDate": "Sat, 26 Dec 2026 10:30:00 +0000",
       "source": "wired.com"
     },
     {
-      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-      "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "pubDate": "Sat, 26 Dec 2026 10:30:00 +0000",
       "source": "wired.com"
     },

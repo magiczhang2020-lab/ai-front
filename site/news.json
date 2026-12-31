@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:17:27.664004+00:00",
+  "updatedAt": "2026-12-31T11:48:16.022212+00:00",
   "items": [
     {
       "title": "Is Kalshi stacked against the little guy?",
@@ -122,9 +122,57 @@
       "source": "techcrunch.com"
     },
     {
-      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
-      "pubDate": "Wed, 30 Dec 2026 11:30:00 +0000",
+      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
+      "link": "https://www.wired.com/review/razer-basilisk-v4-pro/",
+      "pubDate": "Thu, 31 Dec 2026 11:30:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
+      "link": "https://www.wired.com/story/best-air-purifiers/",
+      "pubDate": "Thu, 31 Dec 2026 11:30:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
+      "link": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
+      "pubDate": "Thu, 31 Dec 2026 11:15:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
+      "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
+      "pubDate": "Thu, 31 Dec 2026 11:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "pubDate": "Thu, 31 Dec 2026 11:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "pubDate": "Thu, 31 Dec 2026 10:30:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
+      "link": "https://www.wired.com/gallery/best-travel-cameras/",
+      "pubDate": "Thu, 31 Dec 2026 10:15:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
+      "link": "https://www.wired.com/gallery/best-mobile-phone-carrier/",
+      "pubDate": "Thu, 31 Dec 2026 10:01:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "The QR Code Backlash Is Back",
+      "link": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
+      "pubDate": "Thu, 31 Dec 2026 10:00:00 +0000",
       "source": "wired.com"
     },
     {
@@ -134,14 +182,20 @@
       "source": "wired.com"
     },
     {
-      "title": "Focal Diva Mezza Utopia Review: A Class of One",
-      "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
-      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
+      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "pubDate": "Wed, 30 Dec 2026 11:30:00 +0000",
       "source": "wired.com"
     },
     {
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
       "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
+      "source": "wired.com"
+    },
+    {
+      "title": "Focal Diva Mezza Utopia Review: A Class of One",
+      "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
       "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
       "source": "wired.com"
     },
@@ -185,60 +239,6 @@
       "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
       "link": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
       "pubDate": "Tue, 29 Dec 2026 11:01:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Getting Government Contracts Is the New Government Efficiency",
-      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Get Ready for AI in Your Brain",
-      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "AT&T Review: Reliable Service, No Frills",
-      "link": "https://www.wired.com/review/att-wireless/",
-      "pubDate": "Tue, 29 Dec 2026 10:30:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "The Worst Hacks of 2026",
-      "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
-      "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
-      "pubDate": "Mon, 28 Dec 2026 20:11:43 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Everything We Know About the US Attack on Cuba",
-      "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
-      "pubDate": "Mon, 28 Dec 2026 16:53:15 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
-      "link": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
-      "pubDate": "Mon, 28 Dec 2026 12:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "The 6 Best Laptops for Battery Life",
-      "link": "https://www.wired.com/story/best-laptops-for-battery-life/",
-      "pubDate": "Mon, 28 Dec 2026 12:00:00 +0000",
-      "source": "wired.com"
-    },
-    {
-      "title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
-      "link": "https://www.wired.com/review/review-klipsch-the-sevens-ii/",
-      "pubDate": "Mon, 28 Dec 2026 11:30:00 +0000",
       "source": "wired.com"
     }
   ],
